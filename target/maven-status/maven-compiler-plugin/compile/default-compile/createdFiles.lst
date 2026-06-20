@@ -1,0 +1,8 @@
+com\resilience\circuitbreaker\dto\UserDto.class
+com\resilience\circuitbreaker\controller\CircuitBreakerController.class
+com\resilience\circuitbreaker\controller\UserController.class
+com\resilience\circuitbreaker\config\CircuitBreakerEventConfig.class
+com\resilience\circuitbreaker\service\UserService.class
+com\resilience\circuitbreaker\service\MockExternalService$ExternalServiceException.class
+com\resilience\circuitbreaker\Application.class
+com\resilience\circuitbreaker\service\MockExternalService.class
